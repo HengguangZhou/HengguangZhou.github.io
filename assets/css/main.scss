@@ -112,8 +112,23 @@ nav a[aria-current], nav a:hover {
 .bio a { color: #212529; text-decoration: underline; text-underline-offset: auto; }
 .bio strong { color: inherit; }
 .profile img { display: block; width: 100%; height: auto; }
-.social { text-align: right; }
-.social a { display: inline-block; color: #212529; margin-left: 1rem; font-size: 1.25rem; }
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+.social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  color: #212529;
+  font-size: 1.25rem;
+}
+.social noscript { font-size: 0.75rem; }
 .social span { font-weight: bold; font-size: 0.875rem; }
 .social a:hover { color: var(--blue); }
 .home-page section { margin-top: 3rem; }
@@ -122,7 +137,6 @@ nav a[aria-current], nav a:hover {
   .home-header { flex-direction: row; }
   .home-header nav { margin: 0 0 0 auto; }
   .intro { grid-template-columns: calc(66.666667% - 1rem) minmax(0, 1fr); }
-  .social { width: 50%; }
 }
 @media (min-width: 992px) {
   .home-page { width: 66.666667%; }

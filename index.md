@@ -3,7 +3,7 @@ layout: home
 title: "Home"
 ---
 
-I am currently a PhD student at UCLA advised by [Prof. Cho-Jui Hsieh](https://web.cs.ucla.edu/~chohsieh/). I led [TurningPointAI](https://www.turningpoint-ai.com/), advised by [Dr. Ruochen Wang](https://ruocwang.github.io/), [Prof. Minhao Cheng](https://cmhcbb.github.io/), and [Prof. Tianyi Zhou](https://tianyizhou.github.io/teaching/). We are a collaborative initiative dedicated to advancing the field of Multimodal Language Agents. Learn more about our work at [TurningPointAI](https://www.turningpoint-ai.com/) and stay updated by following us on [X](https://x.com/TurningPointAI). Previously, I was fortunate to work with [Prof. Yue Gao](https://www.gaoyue.org/) on 3D computer vision at Tsinghua University.
+I am currently a PhD student at UCLA advised by [Prof. Cho-Jui Hsieh](https://web.cs.ucla.edu/~chohsieh/). I am also a research intern at [Arena](https://arena.ai/), where I evaluate user simulators for interactive agents. I led [TurningPointAI](https://www.turningpoint-ai.com/), advised by [Dr. Ruochen Wang](https://ruocwang.github.io/), [Prof. Minhao Cheng](https://cmhcbb.github.io/), and [Prof. Tianyi Zhou](https://tianyizhou.github.io/). We are a collaborative initiative dedicated to advancing the field of Multimodal Language Agents. Learn more about our work at [TurningPointAI](https://www.turningpoint-ai.com/) and stay updated by following us on [X](https://x.com/TurningPointAI). Previously, I was fortunate to work with [Prof. Yue Gao](https://www.gaoyue.org/) on 3D computer vision at Tsinghua University.
 
 My research was supported by the 2025–2026 Amazon Trainium Research Fellowship. For further information, please see my [CV](/assets/files/cv.pdf) (last updated December 16, 2026).
 
