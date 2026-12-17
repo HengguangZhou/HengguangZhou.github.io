@@ -1,6 +1,7 @@
 - institution: "Arena"
   dates: "June 2026–present"
   role: "Research Intern"
+  mentors: "I-hung Hsu"
   projects: "On Evaluating User Simulators for Interactive Agents"
   project_url: "https://hengguangzhou.github.io/on-evaluating-user-simulators/"
   summary: "Evaluated six user simulators on 351 real multi-turn sessions in 23 languages."
