@@ -1,64 +1,35 @@
-<div class="row g-5 mb-5">
-  <div>
-    {% if page.title == "Home" %}
-      <h3 class="fw-bold border-bottom pb-3 mb-5">Publications(First Author)</h3>
-      {% for item in site.data.publications.featured %}
-       <div class="publication mb-4">
-        <p><a href="{{ item.url }}">{{ item.name }}</a></p>
-          <div class="author">{{ item.authors }}</div>
-          <div class="periodical"><em>{{ item.conference }}</em>
-        <div class="links">
-          {% if item.pdf %} 
-          <a href="{{ item.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-          {% endif %}
-          {% if item.code %} 
-          <a href="{{ item.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-          {% endif %}
-          {% if item.page %} 
-          <a href="{{ item.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
-          {% endif %}
-          {% if item.blog %} 
-          <a href="{{ item.blog }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Blog</a>
-          {% endif %}
-          {% if item.bibtex %} 
-          <a href="{{ item.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
-          {% endif %}
-          {% if item.notes %} 
-          <strong> <i style="color:#e74d3c">{{ item.notes }}</i></strong>
-          {% endif %}
-          {% if item.others %} 
-          {{ item.others }}
-          {% endif %}
+{% assign papers = site.data.publications %}
+{% assign heading = 'h2' %}
+{% if include.featured %}
+  {% assign heading = 'h3' %}
+  {% assign papers = papers | where: "featured", true %}
+{% endif %}
+<ol class="papers">
+  {% for paper in papers %}
+    <li>
+      <div class="venue">
+        {% if paper.venue contains 'arXiv:' %}
+          <em>arXiv 20{{ paper.venue | slice: 6, 2 }}</em>
+          <span>{{ paper.venue | remove: 'arXiv:' }}</span>
+        {% else %}
+          <em>{{ paper.venue | split: ', pp.' | first }}</em>
+        {% endif %}
+      </div>
+      <div>
+        <{{ heading }} class="paper-title">
+          <a href="{{ paper.url }}">{{ paper.title | escape }}</a>
+        </{{ heading }}>
+        <div class="authors">{{ paper.authors | escape | replace: 'Hengguang Zhou', '<strong>Hengguang Zhou</strong>' | replace: 'L. Zhou', '<strong>L. Zhou</strong>' }}</div>
+        <div class="links resources">
+          {% if paper.pdf %}<a href="{{ paper.pdf }}">PDF</a>{% endif %}
+          {% if paper.project %}<a href="{{ paper.project }}">Project</a>{% endif %}
+          {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+          {% if paper.blog %}<a href="{{ paper.blog }}">Blog</a>{% endif %}
+          {% if paper.proceedings %}<a href="{{ paper.proceedings }}">Proceedings</a>{% endif %}
+          {% if paper.url contains 'doi.org' %}<a href="{{ paper.url }}">DOI</a>{% endif %}
         </div>
       </div>
-      {% endfor %}
-    {% else %}
-      <h3 class="fw-bold border-bottom pb-3 mb-5">Publications</h3>
-      {% for item in site.data.publications.index %}
-        <p><a href="{{ item.url }}">{{ item.name }}</a></p>
-          <div class="author">{{ item.authors }}</div>
-          <div class="periodical"><em>{{ item.conference }}</em>
-        <div class="links">
-          {% if item.pdf %} 
-          <a href="{{ item.pdf }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-          {% endif %}
-          {% if item.code %} 
-          <a href="{{ item.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
-          {% endif %}
-          {% if item.page %} 
-          <a href="{{ item.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Project Page</a>
-          {% endif %}
-          {% if item.bibtex %} 
-          <a href="{{ item.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTex</a>
-          {% endif %}
-          {% if item.notes %} 
-          <strong> <i style="color:#e74d3c">{{ item.notes }}</i></strong>
-          {% endif %}
-          {% if item.others %} 
-          {{ item.others }}
-          {% endif %}
-        </div>
-      {% endfor %}
-    {% endif %}
-  </div>
-</div>
+    </li>
+  {% endfor %}
+</ol>
+{% if include.featured %}<p class="legend">* Equal contribution</p>{% endif %}

@@ -1,5 +1,29 @@
-- title: 'Professor of Physics'
-  description: 'McMaster University (2005 – present)'
+- institution: "TurningPointAI, University of California, Los Angeles"
+  dates: "2023–present"
+  role: "Lead"
+  mentors: "Dr. Ruochen Wang and Prof. Cho-Jui Hsieh"
+  projects: "Multimodal Reasoning (ICLR 2026 Workshop on Efficient Spatial Reasoning), Multimodal Oversensitivity (ICLR 2025), Text-to-Image Reward Hacking (CVPR 2026 Findings)"
 
-- title: 'Associate Faculty'
-  description: 'McGill University (1987 – 2005)'
+- institution: "DeepSE, Hong Kong University of Science and Technology"
+  dates: "2022–2023"
+  role: "Research Assistant"
+  mentors: "Minsoo Khang and Dr. Lucy Park"
+  projects: "Ontology-free Visually Rich Document Understanding"
+
+- institution: "Dynamic Graphics Project, University of Toronto"
+  dates: "2020"
+  role: "Research Assistant"
+  mentors: "Dr. Hsueh-Ti Liu and Prof. Alec Jacobson"
+  projects: "Mesh Convolution Neural Network"
+
+- institution: "HMI Lab, Huawei Technologies Canada"
+  dates: "2019–2020"
+  role: "Intern Research Engineer"
+  mentors: "Kevin Fan"
+  projects: "AR Mobile Device Projection System for Foldable Interaction Studies (MobileHCI 2020), VR Video Editing"
+
+- institution: "iMoon-Lab, Tsinghua University"
+  dates: "2018"
+  role: "Research Intern"
+  mentors: "Zhengyue Huang and Prof. Yue Gao"
+  projects: "Camera Constraint-Free Multi-View Convolutional Neural Network (AAAI 2019)"

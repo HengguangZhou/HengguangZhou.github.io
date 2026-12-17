@@ -1,6 +1,8 @@
 ---
 layout: post
-title: "We presented the first test suite assessing if current MLLMs overreact to benign queries!"
+title: "Introducing MOSSBench, a test of how models respond to safe queries"
 ---
 
-We presented the first test suite assessing if current MLLMs overreact to benign queries!
+We built [MOSSBench](https://turningpoint-ai.github.io/MOSSBench/) to test whether multimodal language models overreact to safe questions about images.
+
+[Read the paper](https://arxiv.org/abs/2406.17806) or [explore the code](https://github.com/xirui-li/MOSSBench).

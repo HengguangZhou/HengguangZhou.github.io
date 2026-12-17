@@ -1,4 +1,4 @@
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-baseurl: "" # the subpath of your site, e.g. /blog
-title: "Hengguang Zhou" # the name of your site, e.g. ACME Corp.
-description: "PhD Student at UCLA"
+url: "https://hengguangzhou.github.io"
+baseurl: ""
+title: "Hengguang Zhou"
+description: "PhD student in Computer Science at UCLA studying multimodal language model post-training, reasoning and agents."

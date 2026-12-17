@@ -1,29 +1,103 @@
-featured:
-- name: 'R1-Zero’s “Aha Moment” in Visual Reasoning on a 2B Non-SFT Model' 
-  page: 'https://github.com/turningpoint-ai/VisualThinker-R1-Zero'
-  blog: 'https://turningpointai.notion.site/the-multimodal-aha-moment-on-2b-model'
-  authors: <strong>Hengguang Zhou*</strong>, Xirui Li*, Ruochen Wang, Minhao Cheng, Tianyi Zhou, Cho-Jui Hsieh
-  notes: We are the first to replicate the r1-like "aha moment" on multimodal task with only a 2b model! Presented by TurningPointAI
-- name: 'MOSSBench: Is Your Multimodal Large Language Model Oversensitive to Safe Queries?' 
-  page: 'https://turningpoint-ai.github.io/MOSSBench/'
-  pdf: 'https://arxiv.org/pdf/2406.17806'
-  code: 'https://github.com/xirui-li/MOSSBench'
-  authors: Xirui Li*, <strong>Hengguang Zhou*</strong>, Ruochen Wang, Tianyi Zhou, Minhao Cheng, Cho-Jui Hsieh
-  conference_short: ICLR,
-  conference: <strong>ICLR</strong>, 2025.
-  notes: TurningPointAI, Accepted by ICLR 2025
+- title: "OmniSyntax: Code as a Unified Multimodal Representation for Agents"
+  authors: "Yuanhao Ban*, Hengguang Zhou*, Jiaqi Feng, Xiaohuan Pei, Justin Cui, Cho-Jui Hsieh"
+  venue: "arXiv:2612.15424"
+  url: "https://arxiv.org/abs/2612.15424"
+  pdf: "https://arxiv.org/pdf/2612.15424"
+  project: "https://banyuanhao.github.io/OmniSyntax-Page/"
+  month: "2026-12"
+  update: "OmniSyntax lets agents turn images, video, and audio into executable code."
+  featured: true
 
+- title: "On Evaluating User Simulators for Interactive Agents"
+  authors: "Hengguang Zhou, I-Hung Hsu, Li Chen, Priyanshi Shrivastava, Anastasios Angelopoulos, Wei-Lin Chiang, Ion Stoica, Cho-Jui Hsieh"
+  venue: "arXiv:2611.24892"
+  url: "https://arxiv.org/abs/2611.24892"
+  pdf: "https://arxiv.org/pdf/2611.24892"
+  project: "https://hengguangzhou.github.io/on-evaluating-user-simulators/"
+  month: "2026-11"
+  update: "We found that some evaluation metrics reward simulated users for accepting broken work."
+  featured: true
 
-index:
-- name: 'MOSSBench: Is Your Multimodal Large Language Model Oversensitive to Safe Queries?' 
-  page: 'https://turningpoint-ai.github.io/MOSSBench/'
-  pdf: 'https://arxiv.org/pdf/2406.17806'
-  code: 'https://github.com/xirui-li/MOSSBench'
-  authors: Xirui Li*, <strong>Hengguang Zhou*</strong>, Ruochen Wang, Tianyi Zhou, Minhao Cheng, Cho-Jui Hsieh
-  conference_short: ICLR,
-  conference: <strong>ICLR2025 </strong>
-  notes: TurningPointAI, Accepted by ICLR 2025
-- name: 'DeepCCFV: Camera Constraint-Free Multi-View Convolutional Neural Network for 3D Object Retrieval'
-  pdf: 'https://ojs.aaai.org/index.php/AAAI/article/view/4868'
-  authors: Zhengyue Huang, Zhehui Zhao, Hengguang Zhou, Xibin Zhao, Yue Gao
-  conference: AAAI19
+- title: "How Far Can Coding Agents Go in Visual Generation?"
+  authors: "Hengguang Zhou*, Yuanhao Ban*, Jiaqi Feng, Xiaohuan Pei, Justin Cui, Cho-Jui Hsieh"
+  venue: "arXiv:2610.19025"
+  url: "https://arxiv.org/abs/2610.19025"
+  pdf: "https://arxiv.org/pdf/2610.19025"
+  month: "2026-10"
+  update: "We tested how well coding agents draw images from 200 prompts on AgentDrawBench."
+  featured: true
+
+- title: "SlackDrive: Reclaiming Runtime Slack for Adaptive Driving Inference"
+  authors: "Xiaohuan Pei, Hengguang Zhou, Yuanhao Ban, Justin Cui, Jiaqi Feng, Haoyu Xie, Tao Huang, Pichao Wang, Yanchao Yang, Cho-Jui Hsieh"
+  venue: "arXiv:2609.28064"
+  url: "https://arxiv.org/abs/2609.28064"
+  pdf: "https://arxiv.org/pdf/2609.28064"
+
+- title: "BAS-OPD: Budget-Aware Selective On-Policy Self-Distillation for Fine-Grained Multimodal Perception"
+  authors: "Zihan Chen, Hengguang Zhou, Yuan Kang, Yiming Zhang, Wenhui Fang, Zenghui Ding, Yining Sun, Cho-Jui Hsieh"
+  venue: "arXiv:2609.25891"
+  url: "https://arxiv.org/abs/2609.25891"
+  pdf: "https://arxiv.org/pdf/2609.25891"
+
+- title: "Stream4D: 4D-Consistency for Streaming Autoregressive Diffusion Video Models"
+  authors: "Yuanhao Ban, Jiaqi Feng, Hengguang Zhou, Xiaohuan Pei, Justin Cui, Cho-Jui Hsieh"
+  venue: "arXiv:2608.19556"
+  url: "https://arxiv.org/abs/2608.19556"
+  pdf: "https://arxiv.org/pdf/2608.19556"
+  project: "https://banyuanhao.github.io/Stream4D/"
+
+- title: "Self-Evolving Visual Questioner"
+  authors: "Yijun Liang, Hengguang Zhou, Ming Li, Lichen Li, Cho-Jui Hsieh, Tianyi Zhou"
+  venue: "arXiv:2606.13929"
+  url: "https://arxiv.org/abs/2606.13929"
+  pdf: "https://arxiv.org/pdf/2606.13929"
+  project: "https://joliang17.github.io/SelfEvolvingVQG/"
+  code: "https://github.com/tianyi-lab/SeeQ"
+
+- title: "Do Prompt-Elicited Trajectories Reflect Training-Time Reward Hacking? A Systematic Study on Monitoring Training-Time Reward Hacking in Code Generation"
+  authors: "Lichen Li, Hengguang Zhou†, Yijun Liang, Tianyi Zhou, Cho-Jui Hsieh"
+  venue: "arXiv:2604.23488"
+  url: "https://arxiv.org/abs/2604.23488"
+  pdf: "https://arxiv.org/pdf/2604.23488"
+  code: "https://github.com/LichenLillc/CoTMonitoring"
+
+- title: "VisualThinker: R1-Zero’s “Aha Moment” in Visual Reasoning on a 2B Non-SFT Model"
+  authors: "Hengguang Zhou*, Xirui Li*, Ruochen Wang, Minhao Cheng, Tianyi Zhou, Cho-Jui Hsieh"
+  venue: "ICLR 2026 Workshop on Efficient Spatial Reasoning"
+  url: "https://arxiv.org/abs/2503.05132"
+  pdf: "https://arxiv.org/pdf/2503.05132"
+  code: "https://github.com/turningpoint-ai/VisualThinker-R1-Zero"
+  blog: "https://turningpointai.notion.site/the-multimodal-aha-moment-on-2b-model"
+  featured: true
+
+- title: "Rethinking RL Evaluation: Can Benchmarks Truly Reveal Failures of RL Methods?"
+  authors: "Zihan Chen, Yiming Zhang, Hengguang Zhou, Zenghui Ding, Yining Sun, Cho-Jui Hsieh"
+  venue: "Findings of ACL 2026, pp. 15692-15709"
+  url: "https://aclanthology.org/2026.findings-acl.769/"
+  pdf: "https://aclanthology.org/2026.findings-acl.769.pdf"
+
+- title: "Understanding Reward Hacking in Text-to-Image Reinforcement Learning"
+  authors: "Yunqi Hong, Kuei-Chun Kao, Hengguang Zhou, Cho-Jui Hsieh"
+  venue: "CVPR 2026 Findings"
+  url: "https://ieeexplore.ieee.org/document/11697787"
+  pdf: "https://arxiv.org/pdf/2601.03468"
+
+- title: "Is Your Multimodal Language Model Oversensitive to Safe Queries?"
+  authors: "Xirui Li*, Hengguang Zhou*, Ruochen Wang, Tianyi Zhou, Minhao Cheng, Cho-Jui Hsieh"
+  venue: "ICLR 2025"
+  url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/50d4f8ff0416cedfe0771b7ad947a197-Abstract-Conference.html"
+  pdf: "https://arxiv.org/pdf/2406.17806"
+  project: "https://turningpoint-ai.github.io/MOSSBench/"
+  code: "https://github.com/xirui-li/MOSSBench"
+  featured: true
+
+- title: "Tent Mode Interactions: Exploring Collocated Multi-User Interaction on a Foldable Device"
+  authors: "G. Saniee-Monfared, K. Fan, Q. Xu, S. Mizobuchi, L. Zhou, P. P. Irani, W. Li"
+  venue: "MobileHCI 2020, pp. 1-12"
+  url: "https://doi.org/10.1145/3379503.3403566"
+
+- title: "DeepCCFV: Camera Constraint-Free Multi-View Convolutional Neural Network for 3D Object Retrieval"
+  authors: "Zhengyue Huang, Zhehui Zhao, Hengguang Zhou, Xibin Zhao, Yue Gao"
+  venue: "AAAI 2019, pp. 8505-8512"
+  url: "https://doi.org/10.1609/aaai.v33i01.33018505"
+  proceedings: "https://ojs.aaai.org/index.php/AAAI/article/view/4868"

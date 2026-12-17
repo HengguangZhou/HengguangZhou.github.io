@@ -1,29 +1,46 @@
 ---
 layout: default
 ---
-
-<div class="row g-5 mb-5">
-  <div class="col-md-8">
-    <h3 class="fw-bold">About me</h3>
+<div class="intro">
+  <div class="bio">
+    <h1>About me</h1>
     {{ content }}
   </div>
-  <div class="col-md-4">
-    <img src="{{ site.github.url }}/assets/img/mypicture_short.jpg" alt="Home" width="100%">
-    <div class="col-md-6 text-end social-media-icons">
+  <div class="profile">
+    <img src="{{ '/assets/img/mypicture_short.jpg' | relative_url }}" alt="Hengguang Zhou" width="1158" height="1237">
+    <div class="social">
       {% for item in site.data.settings.social %}
-        <a href="{{ item.link }}" class="ms-3 fs-5"><i class="{{ item.icon }}"></i></a>
+        <a href="{{ item.link }}" aria-label="{{ item.name }}" title="{{ item.name }}"><i class="fab fa-{{ item.icon }}" aria-hidden="true"></i><noscript>{{ item.name }}</noscript></a>
       {% endfor %}
+      <a href="{{ site.data.settings.cv | relative_url }}" aria-label="CV (PDF)" title="CV (PDF)"><span>CV</span></a>
     </div>
   </div>
 </div>
 
-<div class="row g-5 mb-5">
-  <div class="col-md-12">
-    <h3 class="fw-bold border-bottom pb-3 mb-5">Updates</h3>
-    {% for post in site.posts %}
-      <p><a href="{{ site.github.url }}/{{ post.url }}">{{ post.title }}</a> - {{ post.date | date: "%B %-d, %Y" }}</p>
+<section id="updates">
+  <div class="heading"><h2>Updates</h2></div>
+  <ul class="updates">
+    {% for paper in site.data.publications %}
+      {% if paper.update %}
+        <li>
+          <time datetime="{{ paper.month }}">{{ paper.month | append: '-01' | date: "%b %Y" }}</time>
+          <a href="{{ paper.url }}">{{ paper.update }}</a>
+        </li>
+      {% endif %}
     {% endfor %}
-  </div>
-</div>
+    {% for post in site.posts %}
+      <li>
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %Y" }}</time>
+        <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
 
-{% include publications.html %}
+<section>
+  <div class="heading">
+    <h2>Selected publications</h2>
+    <a href="{{ '/publications' | relative_url }}">All {{ site.data.publications | size }} publications <span aria-hidden="true">→</span></a>
+  </div>
+  {% include publications.html featured=true %}
+</section>

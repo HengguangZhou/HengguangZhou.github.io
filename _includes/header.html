@@ -1,15 +1,24 @@
-<header class="d-flex flex-column flex-md-row align-items-center pb-3 mb-5 border-bottom">
+{% if page.layout == 'home' %}
+<header class="home-header">
   <div>
-    <a href="{{ site.github.url }}/" class="d-flex align-items-center text-decoration-none">
-      <span class="fs-4 fw-bold">{{ site.title }}</span>
-    </a>
-    <a href="{{ site.github.url }}/" class="d-flex align-items-center text-decoration-none">
-      <span>{{ site.description }}</span>
-    </a>
+    <a href="{{ '/' | relative_url }}"><strong>{{ site.title }}</strong></a>
+    <a href="{{ '/' | relative_url }}">PhD Student at UCLA</a>
   </div>
-  <nav class="d-inline-flex mt-2 mt-md-0 ms-md-auto">
+  <nav aria-label="Main">
     {% for item in site.data.settings.menu %}
-      <a class="me-3 py-2 text-decoration-none" href="{{ site.github.url }}{{ item.url }}">{{ item.name }}</a>
+      {% if item.url == '/publications' or item.url == '/contact' %}
+        <a href="{{ item.url | relative_url }}">{{ item.name | downcase }}</a>
+      {% endif %}
     {% endfor %}
   </nav>
 </header>
+{% else %}
+<header class="masthead">
+  <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav aria-label="Main">
+    {% for item in site.data.settings.menu %}
+      <a href="{{ item.url | relative_url }}"{% if page.title == item.name %} aria-current="page"{% endif %}>{{ item.name }}</a>
+    {% endfor %}
+  </nav>
+</header>
+{% endif %}

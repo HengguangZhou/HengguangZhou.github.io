@@ -1,12 +1,12 @@
 menu:
-- {name: 'publications', url: '/publications'}
-- {name: 'contact', url: '/contact'}
+  - {name: 'Home', url: '/'}
+  - {name: 'Publications', url: '/publications'}
+  - {name: 'CV', url: '/cv'}
+  - {name: 'Contact', url: '/contact'}
 
+email: 'hgzhou42@g.ucla.edu'
+cv: '/assets/files/cv.pdf'
 social:
-- {icon: 'fab fa-github', link: 'https://github.com/HengguangZhou'}
-- {icon: 'fab fa-twitter', link: 'https://x.com/hgzhou42'}
-- {icon: 'fab fa-linkedin', link: 'https://www.linkedin.com/in/hengguang-zhou/'}
-- {icon: 'ai ai-cv', link: 'assets/files/cv.pdf'}
-
-contacts:
-- {name: 'Hengguang Zhou', department: 'Computer Science', institution: 'UCLA', email: 'hgzhou42@g.ucla.edu'}
+  - {name: 'GitHub', icon: 'github', link: 'https://github.com/HengguangZhou'}
+  - {name: 'X', icon: 'twitter', link: 'https://x.com/hgzhou42'}
+  - {name: 'LinkedIn', icon: 'linkedin', link: 'https://www.linkedin.com/in/hengguang-zhou/'}

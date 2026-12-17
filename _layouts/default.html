@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="en">
   {% include head.html %}
   <body>
-    <div class="col-lg-8 mx-auto p-3 py-md-5">
+    <div class="{% if page.layout == 'home' %}home-page{% else %}page{% endif %}">
       {% include header.html %}
-      {{ content }}
+      <main id="main">
+        {{ content }}
+      </main>
       {% include footer.html %}
     </div>
   </body>

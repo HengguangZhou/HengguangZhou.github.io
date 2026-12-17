@@ -1,33 +1,39 @@
 ---
 layout: default
 ---
-
+<div class="heading">
+  <h1>Curriculum vitae</h1>
+  <a href="{{ site.data.settings.cv | relative_url }}">Full CV (PDF) <span aria-hidden="true">↗</span></a>
+</div>
 {{ content }}
 
-<div class="row g-5 mb-5">
-  <div>
-    <h3 class="fw-bold border-bottom pb-3 mb-5">CV</h3>
-    <div class="row g-5 mb-5">
-      <div class="col-md-2">
-        <h4>Education</h4>
+<section class="cv">
+  <h2>Education</h2>
+  {% for entry in site.data.cv.education %}
+    <article>
+      <div class="dates">{{ entry.dates }}</div>
+      <div>
+        <h3>{{ entry.institution }}</h3>
+        <p>{{ entry.degree }}</p>
+        {% if entry.advisor %}<p>Advised by <a href="https://web.cs.ucla.edu/~chohsieh/">{{ entry.advisor }}</a></p>{% endif %}
+        {% if entry.honors %}<p>{{ entry.honors }}</p>{% endif %}
       </div>
-      <div class="col-md-10">
-        {% for section in site.data.cv.education %}
-          <p class="fw-bold">{{ section.title }}</p>
-          <p>{{ section.description }}</p>
-        {% endfor %}
+    </article>
+  {% endfor %}
+</section>
+
+<section class="cv">
+  <h2>Research and industry experience</h2>
+  {% for entry in site.data.cv.academic-experience %}
+    <article>
+      <div class="dates">{{ entry.dates }}</div>
+      <div>
+        <h3>{{ entry.institution }}</h3>
+        <p class="role">{{ entry.role }}</p>
+        <p>{{ entry.projects }}</p>
+        <p class="mentors">Mentored by {{ entry.mentors }}</p>
       </div>
-    </div>
-    <div class="row g-5 mb-5">
-      <div class="col-md-2">
-        <h4>Academic Experience</h4>
-      </div>
-      <div class="col-md-10">
-        {% for section in site.data.cv.academic-experience %}
-          <p class="fw-bold">{{ section.title }}</p>
-          <p>{{ section.description }}</p>
-        {% endfor %}
-      </div>
-    </div>
-  </div>
-</div>
+    </article>
+  {% endfor %}
+</section>
+<a class="more" href="{{ '/publications' | relative_url }}">All {{ site.data.publications | size }} publications <span aria-hidden="true">→</span></a>

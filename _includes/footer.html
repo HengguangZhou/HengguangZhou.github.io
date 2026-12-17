@@ -1,9 +1,8 @@
-<footer class="pt-5 my-5 text-muted border-top">
-  <div class="row">
-    <div class="col-md-6 text-end social-media-icons">
-      {% for item in site.data.settings.social %}
-        <a href="{{ item.link }}" class="ms-3 fs-5"><i class="{{ item.icon }}"></i></a>
-      {% endfor %}
-    </div>
+<footer>
+  <span>{{ site.title }} · UCLA</span>
+  <div class="links">
+    <a href="mailto:{{ site.data.settings.email }}">Email</a>
+    {% if page.layout == 'home' %}<a href="{{ '/cv' | relative_url }}">CV</a>{% endif %}
+    <a href="{{ site.data.settings.cv | relative_url }}">CV (PDF)</a>
   </div>
 </footer>
