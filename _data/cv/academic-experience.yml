@@ -4,7 +4,7 @@
   mentors: "I-hung Hsu"
   projects: "On Evaluating User Simulators for Interactive Agents"
   project_url: "https://hengguangzhou.github.io/on-evaluating-user-simulators/"
-  summary: "Evaluated six user simulators on 351 real multi-turn sessions in 23 languages."
+  summary: "Proposed a perturbation-based meta-evaluation that exposed blind spots in four existing user simulator benchmarks and developed a comprehensive evaluation suite covering all 10 tested failure modes."
 
 - institution: "TurningPointAI, University of California, Los Angeles"
   dates: "2023–present"
