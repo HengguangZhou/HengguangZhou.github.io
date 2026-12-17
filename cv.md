@@ -5,7 +5,7 @@ description: "Hengguang Zhou’s education, research and industry experience, an
 ---
 
 **Research Interests**: My research centers on advancing **MLLM post-training**, with a focus on **Reasoning/Agent** and **Multimodal**.
-- **Reasoning and agents**: Advancing multi-turn, interactive, reasoning-driven (M)LLM agents ([VisualThinker](https://github.com/turningpoint-ai/VisualThinker-R1-Zero/), [On User Simulator Evaluation](https://hengguangzhou.github.io/on-evaluating-user-simulators/ "On Evaluating User Simulators for Interactive Agents")).
+- **Reasoning and agents**: Advancing multi-turn, interactive, reasoning-driven (M)LLM agents ([VisualThinker](https://github.com/turningpoint-ai/VisualThinker-R1-Zero/), [On Evaluating User Simulators](https://hengguangzhou.github.io/on-evaluating-user-simulators/ "On Evaluating User Simulators for Interactive Agents")).
 - **Multimodal**: How models interpret the physical world across sensory modalities ([VisualThinker](https://github.com/turningpoint-ai/VisualThinker-R1-Zero), [MOSSBench](https://turningpoint-ai.github.io/MOSSBench/), [CodingDrawer](https://arxiv.org/abs/2610.19025 "How Far Can Coding Agents Go in Visual Generation?"), [OmniSyntax](https://arxiv.org/abs/2612.15424)).
 {: .cv-research}
 
